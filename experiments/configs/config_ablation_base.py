@@ -1,0 +1,34 @@
+"""
+Base config for ablation experiments.
+
+These configs are new files only and do not modify the original experiment
+settings on disk.
+"""
+import config as cfg
+
+EXPERIMENT_NAME = "ablation_base"
+ABLATION_NAME = "base"
+DESCRIPTION = "Base template for ablation experiments."
+
+LOG_DIR = "./results_ablation/base/logs"
+CHECKPOINT_DIR = "./results_ablation/base/checkpoints"
+
+FEDAVG_ROUNDS = cfg.FEDAVG_ROUNDS
+BATCH_SIZE = cfg.BATCH_SIZE
+LEARNING_RATE = cfg.LEARNING_RATE
+LOCAL_EPOCHS = cfg.LOCAL_EPOCHS
+GRADIENT_MASK_RATIO = cfg.GRADIENT_MASK_RATIO
+
+PUBLIC_TASK_WEIGHT = cfg.TASK_WEIGHT_PUBLIC
+PUBLIC_LOGIT_DISTILL_WEIGHT = cfg.LOGIT_DISTILL_WEIGHT_PUBLIC
+PUBLIC_ALIGN_WEIGHT = cfg.IMG_TEXT_ALIGN_WEIGHT_PUBLIC
+
+PRIVATE_TASK_WEIGHT = cfg.TASK_WEIGHT_PRIVATE
+PRIVATE_LOGIT_DISTILL_WEIGHT = cfg.LOGIT_DISTILL_WEIGHT_PRIVATE
+PRIVATE_ALIGN_WEIGHT = cfg.IMG_TEXT_ALIGN_WEIGHT_PRIVATE
+
+SERVER_BETA = 0.4
+AGGREGATION_MODE = "robust"
+GLOBAL_MODEL_VARIANT = "attention"
+USE_PRIVATE_DISTILLATION = True
+
